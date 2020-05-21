@@ -86,7 +86,7 @@ En esta opción, el usuario dispondrá de información de la empresa para poder 
 		 printf("Y dejamos tambien nuestro correo para mas ayuda ladosistufarmaciaonline@hotmail.com\n ");    
  ```
 ## Preguntas frecuentes
-Si pulsas 4, tienes la posibilidad de ver las preguntas mas frecuentes.
+Si pulsas 4, tienes la posibilidad de ver las preguntas mas frecuentes.Para mostrar las preguntas más frecuentes realizadas por otros usuarios las hemos recogido en fichero llamado  ` preguntas.txt `.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/preguntas_frecuentes.png)
 
 ## Salir del programa
