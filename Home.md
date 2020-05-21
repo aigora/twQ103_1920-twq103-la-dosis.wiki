@@ -63,4 +63,5 @@ En este caso usuario debe pulsar 1, a continuación el programa le hace 2 pregun
 
 **CODIGO UTILIZADO**: hemos utilizado un do while para poder hacer una suma iterativa. En la función cupones hemos utilizado condicionales y dentro de ellos un do while para la opcion de que te lo envien a domicilio. Luego hemos utilizado un strcmp para comprobar si el cupon (_dosis_) que ha introducido el usuario es correcto y así se le aplique el descuento.
 
-
+## Catalogo
+En esta opción el usuario tiene la posibilidad de ver los productos con sus respectos precios.
