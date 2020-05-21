@@ -58,9 +58,10 @@ Ahora pasamos a analizar el menú de usuario que como hemos dicho anteriormente 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/menu_usario.png)
 
-## COMPRA
+## Compra
 En este caso usuario debe pulsar 1, a continuación el programa le hace 2 preguntas, una primera si es familia numerosa y si es mayor de 65, en caso de escoger alguna de las 2 opciones el cliente obtendrá un 30 % de descuento en su compra. Una vez que se responden estas preguntas saldrá el catálogo con los precios de cada producto este proceso lo hemos realizado con una función llamada compra donde nos muestra el catalogo y nos permite ir seleccionando todos los productos que queramos comprar hasta pulsar la tecla 13 que es la de finalizar compra, cuando se pulsa 13 le aparecerá el precio final de todos los productos que haya seleccionado.
 
+**CODIGO UTILIZADO**: hemos utilizado un do while para poder hacer una suma iterativa.
 
 
 
