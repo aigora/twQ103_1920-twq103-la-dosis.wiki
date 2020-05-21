@@ -19,6 +19,7 @@ Una vez registrado la página le redirige a un submenú de usuario donde tienes 
 3. Atención personalizada
 4. Preguntas frecuentes 
 5. Salir
+
 Este submenú lo explicaremos más abajo.
 
 * Iniciar sesión --> Se accede pulsando ‘2’, a continuación se pedirá el nombre de usuario que se utilizó al registrarse y su contraseña. Si son correctos ambos se permite entrar al usuario a la aplicación, en caso contrario se pedirá el usuario/contraseña tantas veces como sea necesarias hasta que la introducción de ambas sea correcta.
