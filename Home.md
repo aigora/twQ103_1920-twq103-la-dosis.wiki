@@ -85,3 +85,5 @@ En esta opción, el usuario dispondrá de información de la empresa para poder 
 		 printf("Nuestro numero de tlf es: 916547890\n");
 		 printf("Y dejamos tambien nuestro correo para mas ayuda ladosistufarmaciaonline@hotmail.com\n ");    
  ```
+## Preguntas frecuentes
+Si pulsas 4, tienes la posibilidad de ver las preguntas mas frecuentes.
