@@ -38,8 +38,8 @@ En esta parte del programa utilizamos un bucle **do while** para pedir al usuari
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_salir.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/salir.png)
 
-## AdministraciónSe accede pulsando ‘4’
-Si eres administrador podrás acceder a toda la información almacenada anteriormente en un fichero de las becas solicitadas mediante un usuario y una contraseña (_admin, 7891_).
+## Administración
+Se accede pulsando ‘4’ si eres administrador podrás acceder a toda la información almacenada anteriormente en un fichero de las becas solicitadas mediante un usuario y una contraseña (_admin, 7891_).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_admin.png)
 
