@@ -6,6 +6,6 @@ Primeramente, cuando el usuario se mete en la aplicación le aparecerá un menú
 2. Iniciar sesión
 3. Salir de la aplicación
 4. Acceder como administrador
-
+![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/menu_principal.png)
 
 
