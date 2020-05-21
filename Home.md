@@ -8,4 +8,10 @@ Primeramente, cuando el usuario se mete en la aplicación le aparecerá un menú
 4. Acceder como administrador
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/menu_principal.png)
 
+Ahora pasaremos a analizar cada opción por separado: 
+
+* Registrarse --> Se accede pulsando ‘1’, a continuación se solicita al usuario una serie de datos personales además de un nombre de usuario y una contraseña. Una vez rellenados estos campos se crea la cuenta, donde los datos del usuario se guardan en un fichero, llamado ` usuarios.txt `
+
+
+
 
