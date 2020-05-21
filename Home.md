@@ -36,6 +36,9 @@ En esta parte del programa utilizamos un bucle **do while** para pedir al usuari
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/salir.png)
 
 * _**Administración**_ --> Se accede pulsando ‘4’
+Si eres administrador podrás acceder a toda la información almacenada anteriormente en un fichero de las becas solicitadas mediante un usuario y una contraseña (admin, 7891).
+FOTO
+Definimos al principio del programa dicho usuario y contraseña para después hacer una comparación y comprobar si son correctos (strcmp). El programa lee el fichero mediante un fread, comprobando previamente que el fichero se abre con normalidad.
 
 
 
