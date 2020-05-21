@@ -77,4 +77,11 @@ En esta opción el usuario tiene la posibilidad de ver los productos con sus res
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/catalogo.png)
 
 ## Atencion personalizada
-En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.
+En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.El código utilizado es el siguiente: 
+ ```
+ printf("Adjuntamos nuestros datos de contacto\n");
+	 	
+	 	 printf("Puedes encontrarnos en: \nC/Lagartera 32 \nC/Plaza Elipa 12 \nAvenida de America\n"); 
+		 printf("Nuestro numero de tlf es: 916547890\n");
+		 printf("Y dejamos tambien nuestro correo para mas ayuda ladosistufarmaciaonline@hotmail.com\n ");    
+ ```
