@@ -24,6 +24,13 @@ Este submenú lo explicaremos más abajo.
 
 * _**Iniciar sesión**_ --> Se accede pulsando ‘2’, a continuación se pedirá el nombre de usuario que se utilizó al registrarse y su contraseña. Si son correctos ambos se permite entrar al usuario a la aplicación, en caso contrario se pedirá el usuario/contraseña tantas veces como sea necesarias hasta que la introducción de ambas sea correcta.
 En este caso para saber si el usuario y la contraseña son correctas usamos un bucle **do while** donde necesitamos el uso de la librería **string.h** ya que utilizaremos _**strcmp**_ para poder ver que el usuario y la contraseña insertada es la correcta.
+![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_usuario.png)
+![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/inicio_sesion.png)
+
+Una vez que la sesión se inicia correctamente nos vuelve a dirigir al submenú de usuario.
+
+* _**Salir de la aplicación**_ --> Se accede pulsando ‘3’, en este caso se abrirá un submenú pidiendo confirmación de si desea realmente salir de la aplicación; en caso afirmativo el usuario deberá pulsar 1 y su sesión se cerrará y en caso contrario deberá pulsar 2 en este caso se le redirigirá al menú principal.
+En esta parte del programa utilizamos un bucle **do while** para pedir al usuario la opción SI o NO esto se repetirá si el usuario teclea cualquier otro número que no sea ni el 1 ni el 2; después usamos un bucle **if-else** para saber si realmente desea salir en caso de pulsar 1 imprimirá un mensaje donde se muestre que su sesión fue cerrada con éxito , en caso de marcar 2 se le redirige al menú principal.
 
 
 
