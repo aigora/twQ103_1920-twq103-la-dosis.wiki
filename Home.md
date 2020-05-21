@@ -35,7 +35,7 @@ En esta parte del programa utilizamos un bucle **do while** para pedir al usuari
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_salir.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/salir.png)
 
-* Administración --> Se accede pulsando ‘4’
+* _**Administración**_ --> Se accede pulsando ‘4’
 
 
 
