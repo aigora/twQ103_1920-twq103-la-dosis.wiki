@@ -89,6 +89,6 @@ En esta opción, el usuario dispondrá de información de la empresa para poder 
 Si pulsas 4, tienes la posibilidad de ver las preguntas mas frecuentes.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/preguntas_frecuentes.png)
 
-##Salir del programa
+## Salir del programa
 Si pulsas 5, en este caso el programa te preguntara si quieres salir de la aplicacion;en caso afirmativo el usuario deberá pulsar 1 y su sesión se cerrará y en caso contrario deberá pulsar 2 en este caso se le redirigirá al menú de usuario.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/salir.png)
