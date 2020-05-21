@@ -10,7 +10,7 @@ Primeramente, cuando el usuario se mete en la aplicación le aparecerá un menú
 
 Ahora pasaremos a analizar cada opción por separado: 
 
-* Registrarse --> Se accede pulsando ‘1’, a continuación se solicita al usuario una serie de datos personales además de un nombre de usuario y una contraseña. Una vez rellenados estos campos se crea la cuenta, donde los datos del usuario se guardan en un fichero, llamado ` usuarios.txt `
+* _**Registrarse**_ --> Se accede pulsando ‘1’, a continuación se solicita al usuario una serie de datos personales además de un nombre de usuario y una contraseña. Una vez rellenados estos campos se crea la cuenta, donde los datos del usuario se guardan en un fichero, llamado ` usuarios.txt `
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/registro.png)
 
 Una vez registrado la página le redirige a un submenú de usuario donde tienes varias opciones:
@@ -22,7 +22,7 @@ Una vez registrado la página le redirige a un submenú de usuario donde tienes 
 
 Este submenú lo explicaremos más abajo.
 
-* Iniciar sesión --> Se accede pulsando ‘2’, a continuación se pedirá el nombre de usuario que se utilizó al registrarse y su contraseña. Si son correctos ambos se permite entrar al usuario a la aplicación, en caso contrario se pedirá el usuario/contraseña tantas veces como sea necesarias hasta que la introducción de ambas sea correcta.
+* _**Iniciar sesión**_ --> Se accede pulsando ‘2’, a continuación se pedirá el nombre de usuario que se utilizó al registrarse y su contraseña. Si son correctos ambos se permite entrar al usuario a la aplicación, en caso contrario se pedirá el usuario/contraseña tantas veces como sea necesarias hasta que la introducción de ambas sea correcta.
 En este caso para saber si el usuario y la contraseña son correctas usamos un bucle **do while** donde necesitamos el uso de la librería **string.h** ya que utilizaremos _**strcmp**_ para poder ver que el usuario y la contraseña insertada es la correcta.
 
 
