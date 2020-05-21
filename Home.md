@@ -26,6 +26,7 @@ Este submenú lo explicaremos más abajo.
 
 ## Iniciar sesión 
 Se accede pulsando ‘2’, a continuación se pedirá el nombre de usuario que se utilizó al registrarse y su contraseña. Si son correctos ambos se permite entrar al usuario a la aplicación, en caso contrario se pedirá el usuario/contraseña tantas veces como sea necesarias hasta que la introducción de ambas sea correcta.
+
 **CODIGO UTILIZADO**:En este caso para saber si el usuario y la contraseña son correctas usamos un bucle **do while** donde necesitamos el uso de la librería **string.h** ya que utilizaremos _**strcmp**_ para poder ver que el usuario y la contraseña insertada es la correcta.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_usuario.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/inicio_sesion.png)
