@@ -74,7 +74,7 @@ En este caso usuario debe pulsar 1, a continuación el programa le hace 2 pregun
 
 ## Catalogo
 En esta opción el usuario tiene la posibilidad de ver los productos con sus respectos precios. Para ello hemos usado un fichero llamado  ` catalogo.txt  `.
-![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/catalogo.png)
+
 
 ## Atencion personalizada
 En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.El código utilizado es el siguiente: 
