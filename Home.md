@@ -44,7 +44,7 @@ Se accede pulsando ‘4’ si eres administrador podrás acceder a toda la infor
 
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/codigo_admin.png)
 
-Definimos al principio del programa dicho usuario y contraseña para después hacer una comparación y comprobar si son correctos (**strcmp**). El programa lee el fichero mediante un **fread**, comprobando previamente que el fichero se abre con normalidad.
+**CODIGO UTILIZADO:**Definimos al principio del programa dicho usuario y contraseña para después hacer una comparación y comprobar si son correctos (**strcmp**). El programa lee el fichero mediante un **fread**, comprobando previamente que el fichero se abre con normalidad.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/informacion.png)
 
 
