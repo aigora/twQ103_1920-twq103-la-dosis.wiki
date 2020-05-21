@@ -49,6 +49,16 @@ Se accede pulsando ‘4’ si eres administrador podrás acceder a toda la infor
 **CODIGO UTILIZADO**:Definimos al principio del programa dicho usuario y contraseña para después hacer una comparación y comprobar si son correctos (**strcmp**). El programa lee el fichero mediante un **fread**, comprobando previamente que el fichero se abre con normalidad.
 ![](https://github.com/aigora/twQ103_1920-twq103-la-dosis/blob/master/Images/informacion.png)
 
+Ahora pasamos a analizar el menú de usuario que como hemos dicho anteriormente tienes 4 opciones.
+1. Comprar
+2. Ver el catálogo
+3. Atención personalizada
+4. Preguntas frecuentes 
+5. Salir
+
+
+
+
 
 
 
